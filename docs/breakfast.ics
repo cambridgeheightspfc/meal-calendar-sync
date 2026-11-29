@@ -8,23 +8,6 @@ NAME:School Breakfast
 REFRESH-INTERVAL;VALUE=DURATION:PT24H
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-UID:3438457@www.sanjuan.edu
-DTSTAMP:20261029T000000Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:Breakfast: Blueberry Banana Mini Loaf / Dip N Crunch Pack / Bagel w
-  Jalapeno Cream Cheese
-DESCRIPTION:\nBlueberry Banana Mini Loaf\n    \n \n    \nDip N Crunch Pack
- \n    \n \n    \nBagel w Jalapeno Cream Cheese\n    \n \n    \nOne break
- fast is available to all students at no cost. All meals are served with fr
- uit variety and 1% low-fat or non-fat chocolate milk (soy milk available u
- pon request). Students must choose at least one fruit option. All grains o
- ffered are whole grain rich. Menu subject to change based on product avail
- ability.\n    \nThis institution is an equal opportunity provider.\n
-TRANSP:TRANSPARENT
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:3438458@www.sanjuan.edu
 DTSTAMP:20261030T000000Z
 DTSTART;VALUE=DATE:20261030
