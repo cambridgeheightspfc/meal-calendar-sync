@@ -8,24 +8,6 @@ NAME:School Lunch
 REFRESH-INTERVAL;VALUE=DURATION:PT24H
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-UID:3453473@www.sanjuan.edu
-DTSTAMP:20261103T000000Z
-DTSTART;VALUE=DATE:20261103
-DTEND;VALUE=DATE:20261104
-SUMMARY:Lunch: Chicken Tenders w Mini Bun (halal) / Burrito\, Bean & Cheese
-  (vegetarian & halal) / Protein Box (vegetarian)
-DESCRIPTION:\nChicken Tenders w Mini Bun (halal)\n    \n \n    \nBurrito\,
-  Bean & Cheese (vegetarian & halal)\n    \n \n    \nProtein Box (vegetari
- an)\n    \n \n    \nOne breakfast is available to all students at no cost
- . All meals are served with fruit variety and 1% low-fat or non-fat chocol
- ate milk (soy milk available upon request). Students must choose at least 
- one fruit option. All grains offered are whole grain rich. Menu subject to
-  change based on product availability.\n    \nThis institution is an equal
-  opportunity provider.\n
-TRANSP:TRANSPARENT
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:3453474@www.sanjuan.edu
 DTSTAMP:20261104T000000Z
 DTSTART;VALUE=DATE:20261104
