@@ -8,24 +8,6 @@ NAME:School Lunch
 REFRESH-INTERVAL;VALUE=DURATION:PT24H
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-UID:3453475@www.sanjuan.edu
-DTSTAMP:20261105T000000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:Lunch: Teriyaki Beef Rice Bowl (beef & fresh) / Falafel Wrap (fresh
- \, halal\, & vegan) / Protein Box (vegetarian)
-DESCRIPTION:\nTeriyaki Beef Rice Bowl (beef & fresh)\n    \n \n    \nFalaf
- el Wrap (fresh\, halal\, & vegan)\n    \n \n    \nProtein Box (vegetarian
- )\n    \n \n    \nOne breakfast is available to all students at no cost. 
- All meals are served with fruit variety and 1% low-fat or non-fat chocolat
- e milk (soy milk available upon request). Students must choose at least on
- e fruit option. All grains offered are whole grain rich. Menu subject to c
- hange based on product availability.\n    \nThis institution is an equal o
- pportunity provider.\n
-TRANSP:TRANSPARENT
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:3453476@www.sanjuan.edu
 DTSTAMP:20261106T000000Z
 DTSTART;VALUE=DATE:20261106
